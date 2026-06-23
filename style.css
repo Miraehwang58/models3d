@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #ebd2e5;
+}
+
+nav {
+    width: 100%;
+    padding: 20px 40px;
+    background: #cfedd2;
+}
+
+.title {
+    color: rgb(0, 0, 0);
+    font-size: 2rem;
+}
+
+
+.section {
+    padding: 40px 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 320px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    text-align: center;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card button {
+    width: 140px;
+    height: 45px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #2c5425;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #26cb39;
+}
+
+.card a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    line-height: 45px;
+}
+
+model-viewer {
+    width: 100%;
+    height: 500px;
+    background: #eee;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.card_opened {
+    width: 100%;
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    padding: 30px;
+    text-align: center;
+}
+
+.card_opened h2 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.card_opened model-viewer{
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.card_opened button {
+    width: 180px;
+    height: 50px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #6c6e5a;
+    cursor: pointer;
+}
+
+.card_opened button:hover {
+    background: #26cb39;
+}
+
+.card_opened a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    color: white;
+    text-decoration: none;
+    line-height: 50px;
+}
+
+
+@media (max-width: 768px) {
+
+    nav {
+        padding: 15px 20px;
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .card img {
+        height: 200px;
+    }
+
+    .card_opened {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .card_opened button {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .card_opened model-viewer {
+        height: 300px;
+    }
+}
